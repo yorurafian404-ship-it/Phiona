@@ -1,0 +1,97 @@
+{
+  "ready": true,
+  "consecutive_turns": [
+    {
+      "prompt": "Hello",
+      "wall_s": 16.19,
+      "text": "Hello there! What would you like to do today?",
+      "tts_clips": 2,
+      "played": 2,
+      "speaking_seen": true,
+      "voice_error": null
+    },
+    {
+      "prompt": "What is two plus two?",
+      "wall_s": 26.71,
+      "text": "Two plus two equals four! \ud83d\ude0a How can I help you with something else today?",
+      "tts_clips": 4,
+      "played": 4,
+      "speaking_seen": true,
+      "voice_error": null
+    }
+  ],
+  "cancel_during_speech": {
+    "submitted": true,
+    "first_audio_seen": true,
+    "before_stop": {
+      "ttsReqs": 2,
+      "started": 1,
+      "ended": 0
+    },
+    "stop_clicked": true,
+    "immediately_after_stop": {
+      "ttsReqs": 2,
+      "started": 1,
+      "ended": 0,
+      "paused": 1,
+      "speaking": false
+    },
+    "four_seconds_after_stop": {
+      "ttsReqs": 2,
+      "started": 1,
+      "ended": 0,
+      "paused": 1,
+      "speaking": false
+    },
+    "events_after_stop": [
+      {
+        "name": "tts_request",
+        "t": 67269,
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "chars": 132
+      },
+      {
+        "name": "tts_response",
+        "t": 84459,
+        "status": 200,
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "synth_s": "16.817",
+        "audio_s": "8.853"
+      },
+      {
+        "name": "tts_blob",
+        "t": 84466,
+        "bytes": 425004,
+        "type": "audio/wav"
+      },
+      {
+        "name": "tts_request",
+        "t": 84470,
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "chars": 93
+      },
+      {
+        "name": "audio_play_called",
+        "t": 84470,
+        "volume": 1
+      },
+      {
+        "name": "audio_play_started",
+        "t": 84559,
+        "duration": 8.85
+      },
+      {
+        "name": "tts_fetch_error",
+        "t": 84847,
+        "err": "AbortError: signal is aborted without reason"
+      },
+      {
+        "name": "audio_paused",
+        "t": 0
+      }
+    ]
+  }
+}

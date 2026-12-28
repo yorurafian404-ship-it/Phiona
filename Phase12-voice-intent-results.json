@@ -1,0 +1,1511 @@
+{
+  "desktop_target": "http://tauri.localhost/",
+  "tauri": true,
+  "settings": {},
+  "models": {
+    "gemini": {
+      "id": "gemini/gemini-2.5-flash-lite",
+      "footer": "gemini/gemini-2.5-flash-lite \u2318K"
+    },
+    "ollama": {
+      "id": "qwen3.5:0.8b",
+      "footer": "qwen3.5:0.8b \u2318K"
+    }
+  },
+  "gemini": {
+    "model": "gemini/gemini-2.5-flash-lite",
+    "select": {
+      "ok": true,
+      "footer": "gemini/gemini-2.5-flash-lite \u2318K"
+    },
+    "autospeak_on": "Auto-speak on",
+    "autospeak_off": "Auto-speak off",
+    "autospeak_on_again": "Auto-speak on",
+    "autospeak_off_again": "Auto-speak off",
+    "turns": {
+      "auto_on": {
+        "prompt": "Hello",
+        "wall_s": 22.58,
+        "final_label": "idle",
+        "final_hint": "Phiona is ready. Type a message or press the microphone.",
+        "voice_error": null,
+        "fallback_button": false,
+        "streaming_at_end": false,
+        "text_chars": 69,
+        "last_text": "Hello! I\u2019m Phiona, your personal assistant. How can I help you today?",
+        "first_token_s": 2.23,
+        "last_text_change_s": 2.23,
+        "labels": [
+          {
+            "t": 0.07,
+            "label": "thinking",
+            "streaming": true
+          },
+          {
+            "t": 2.23,
+            "label": "preparing voice",
+            "streaming": false
+          },
+          {
+            "t": 8.39,
+            "label": "speaking",
+            "streaming": false
+          },
+          {
+            "t": 9.55,
+            "label": "preparing voice",
+            "streaming": false
+          },
+          {
+            "t": 14.47,
+            "label": "speaking",
+            "streaming": false
+          },
+          {
+            "t": 16.92,
+            "label": "preparing voice",
+            "streaming": false
+          },
+          {
+            "t": 20.51,
+            "label": "speaking",
+            "streaming": false
+          },
+          {
+            "t": 22.11,
+            "label": "idle",
+            "streaming": false
+          }
+        ],
+        "tts_requests": 3,
+        "tts_providers": [
+          "kokoro"
+        ],
+        "tts_voices": [
+          "af_heart"
+        ],
+        "tts_ok": 3,
+        "tts_statuses": [
+          200,
+          200,
+          200
+        ],
+        "audio_play_started": 3,
+        "audio_ended": 3,
+        "audio_rejected": 0,
+        "audio_errors": 0,
+        "first_audio_play_s": 7.78,
+        "audio_starts_s": [
+          7.78,
+          14.47,
+          20.57
+        ],
+        "audio_durations": [
+          0.79,
+          2.11,
+          1.41
+        ],
+        "audio_end_s": [
+          9.81,
+          17.09,
+          22.29
+        ],
+        "audio_overlaps_text_stream": false,
+        "tts_request_starts_s": [
+          2.34,
+          6.72,
+          14.34
+        ],
+        "events": [
+          {
+            "name": "tts_request",
+            "t": 2341,
+            "provider": "kokoro",
+            "voice": "af_heart",
+            "chars": 6,
+            "snippet": "Hello!"
+          },
+          {
+            "name": "tts_response",
+            "t": 6711,
+            "status": 200,
+            "tts": null,
+            "voice": null,
+            "synth": null,
+            "audio": null
+          },
+          {
+            "name": "tts_request",
+            "t": 6724,
+            "provider": "kokoro",
+            "voice": "af_heart",
+            "chars": 36,
+            "snippet": "I\u2019m Phiona, your personal assistant."
+          },
+          {
+            "name": "audio_play_called",
+            "t": 6727,
+            "volume": 1
+          },
+          {
+            "name": "audio_play_started",
+            "t": 7781,
+            "duration": 0.79
+          },
+          {
+            "name": "audio_paused",
+            "t": 9808,
+            "currentTime": 0.79,
+            "ended": true
+          },
+          {
+            "name": "audio_ended",
+            "t": 9808,
+            "duration": 0.79
+          },
+          {
+            "name": "tts_response",
+            "t": 14310,
+            "status": 200,
+            "tts": null,
+            "voice": null,
+            "synth": null,
+            "audio": null
+          },
+          {
+            "name": "tts_request",
+            "t": 14337,
+            "provider": "kokoro",
+            "voice": "af_heart",
+            "chars": 25,
+            "snippet": "How can I help you today?"
+          },
+          {
+            "name": "audio_play_called",
+            "t": 14339,
+            "volume": 1
+          },
+          {
+            "name": "audio_play_started",
+            "t": 14473,
+            "duration": 2.11
+          },
+          {
+            "name": "audio_paused",
+            "t": 17093,
+            "currentTime": 2.11,
+            "ended": true
+          },
+          {
+            "name": "audio_ended",
+            "t": 17093,
+            "duration": 2.11
+          },
+          {
+            "name": "tts_response",
+            "t": 20418,
+            "status": 200,
+            "tts": null,
+            "voice": null,
+            "synth": null,
+            "audio": null
+          },
+          {
+            "name": "audio_play_called",
+            "t": 20446,
+            "volume": 1
+          },
+          {
+            "name": "audio_play_started",
+            "t": 20573,
+            "duration": 1.41
+          },
+          {
+            "name": "audio_paused",
+            "t": 22287,
+            "currentTime": 1.41,
+            "ended": true
+          },
+          {
+            "name": "audio_ended",
+            "t": 22287,
+            "duration": 1.41
+          }
+        ],
+        "stopped": false,
+        "stop_at_s": null
+      },
+      "auto_off": {
+        "prompt": "What is two plus two? Answer in one short sentence.",
+        "wall_s": 2.98,
+        "final_label": "idle",
+        "final_hint": "Phiona is ready. Type a message or press the microphone.",
+        "voice_error": null,
+        "fallback_button": false,
+        "streaming_at_end": false,
+        "text_chars": 21,
+        "last_text": "Two plus two is four.",
+        "first_token_s": 2.5,
+        "last_text_change_s": 2.5,
+        "labels": [
+          {
+            "t": 0.02,
+            "label": "idle",
+            "streaming": false
+          },
+          {
+            "t": 0.37,
+            "label": "thinking",
+            "streaming": true
+          },
+          {
+            "t": 2.5,
+            "label": "idle",
+            "streaming": false
+          }
+        ],
+        "tts_requests": 0,
+        "tts_providers": [],
+        "tts_voices": [],
+        "tts_ok": 0,
+        "tts_statuses": [],
+        "audio_play_started": 0,
+        "audio_ended": 0,
+        "audio_rejected": 0,
+        "audio_errors": 0,
+        "first_audio_play_s": null,
+        "audio_starts_s": [],
+        "audio_durations": [],
+        "audio_end_s": [],
+        "audio_overlaps_text_stream": false,
+        "tts_request_starts_s": [],
+        "events": [],
+        "stopped": false,
+        "stop_at_s": null
+      },
+      "say_aloud": {
+        "prompt": "Say your answer aloud. What is the capital of France? Answer in one short sentence.",
+        "wall_s": 13.11,
+        "final_label": "idle",
+        "final_hint": "Phiona is ready. Type a message or press the microphone.",
+        "voice_error": null,
+        "fallback_button": false,
+        "streaming_at_end": false,
+        "text_chars": 31,
+        "last_text": "Paris is the capital of France.",
+        "first_token_s": 2.28,
+        "last_text_change_s": 2.45,
+        "labels": [
+          {
+            "t": 0.01,
+            "label": "idle",
+            "streaming": false
+          },
+          {
+            "t": 0.17,
+            "label": "thinking",
+            "streaming": true
+          },
+          {
+            "t": 2.45,
+            "label": "preparing voice",
+            "streaming": false
+          },
+          {
+            "t": 10.5,
+            "label": "speaking",
+            "streaming": false
+          },
+          {
+            "t": 12.62,
+            "label": "idle",
+            "streaming": false
+          }
+        ],
+        "tts_requests": 1,
+        "tts_providers": [
+          "kokoro"
+        ],
+        "tts_voices": [
+          "af_heart"
+        ],
+        "tts_ok": 1,
+        "tts_statuses": [
+          200
+        ],
+        "audio_play_started": 1,
+        "audio_ended": 1,
+        "audio_rejected": 0,
+        "audio_errors": 0,
+        "first_audio_play_s": 9.98,
+        "audio_starts_s": [
+          9.98
+        ],
+        "audio_durations": [
+          1.81
+        ],
+        "audio_end_s": [
+          12.78
+        ],
+        "audio_overlaps_text_stream": false,
+        "tts_request_starts_s": [
+          2.6
+        ],
+        "events": [
+          {
+            "name": "tts_request",
+            "t": 2600,
+            "provider": "kokoro",
+            "voice": "af_heart",
+            "chars": 31,
+            "snippet": "Paris is the capital of France."
+          },
+          {
+            "name": "tts_response",
+            "t": 9604,
+            "status": 200,
+            "tts": null,
+            "voice": null,
+            "synth": null,
+            "audio": null
+          },
+          {
+            "name": "audio_play_called",
+            "t": 9616,
+            "volume": 1
+          },
+          {
+            "name": "audio_play_started",
+            "t": 9985,
+            "duration": 1.81
+          },
+          {
+            "name": "audio_paused",
+            "t": 12775,
+            "currentTime": 1.81,
+            "ended": true
+          },
+          {
+            "name": "audio_ended",
+            "t": 12776,
+            "duration": 1.81
+          }
+        ],
+        "stopped": false,
+        "stop_at_s": null
+      },
+      "read_previous": {
+        "prompt": "Read your previous response aloud.",
+        "wall_s": 10.65,
+        "final_label": "idle",
+        "final_hint": "Phiona is ready. Type a message or press the microphone.",
+        "voice_error": null,
+        "fallback_button": false,
+        "streaming_at_end": false,
+        "text_chars": 31,
+        "last_text": "Paris is the capital of France.",
+        "first_token_s": 0.04,
+        "last_text_change_s": 0.04,
+        "labels": [
+          {
+            "t": 0.04,
+            "label": "preparing voice",
+            "streaming": false
+          },
+          {
+            "t": 8.11,
+            "label": "speaking",
+            "streaming": false
+          },
+          {
+            "t": 10.18,
+            "label": "idle",
+            "streaming": false
+          }
+        ],
+        "tts_requests": 1,
+        "tts_providers": [
+          "kokoro"
+        ],
+        "tts_voices": [
+          "af_heart"
+        ],
+        "tts_ok": 1,
+        "tts_statuses": [
+          200
+        ],
+        "audio_play_started": 1,
+        "audio_ended": 1,
+        "audio_rejected": 0,
+        "audio_errors": 0,
+        "first_audio_play_s": 7.64,
+        "audio_starts_s": [
+          7.64
+        ],
+        "audio_durations": [
+          1.81
+        ],
+        "audio_end_s": [
+          10.38
+        ],
+        "audio_overlaps_text_stream": false,
+        "tts_request_starts_s": [
+          0.24
+        ],
+        "events": [
+          {
+            "name": "tts_request",
+            "t": 245,
+            "provider": "kokoro",
+            "voice": "af_heart",
+            "chars": 31,
+            "snippet": "Paris is the capital of France."
+          },
+          {
+            "name": "tts_response",
+            "t": 7462,
+            "status": 200,
+            "tts": null,
+            "voice": null,
+            "synth": null,
+            "audio": null
+          },
+          {
+            "name": "audio_play_called",
+            "t": 7472,
+            "volume": 1
+          },
+          {
+            "name": "audio_play_started",
+            "t": 7638,
+            "duration": 1.81
+          },
+          {
+            "name": "audio_paused",
+            "t": 10375,
+            "currentTime": 1.81,
+            "ended": true
+          },
+          {
+            "name": "audio_ended",
+            "t": 10375,
+            "duration": 1.81
+          }
+        ],
+        "stopped": false,
+        "stop_at_s": null
+      },
+      "speak_for_stop": {
+        "prompt": "Say your answer aloud in about 30 words: why is the sky blue?",
+        "wall_s": 42.7,
+        "final_label": "idle",
+        "final_hint": "Phiona is ready. Type a message or press the microphone.",
+        "voice_error": null,
+        "fallback_button": false,
+        "streaming_at_end": false,
+        "text_chars": 194,
+        "last_text": "The sky appears blue because air molecules scatter sunlight, and shorter blue wavelengths are scattered more efficiently than longer red ones, filling the atmosphere with a blue hue to our eyes.",
+        "first_token_s": 2.09,
+        "last_text_change_s": 2.09,
+        "labels": [
+          {
+            "t": 0.0,
+            "label": "idle",
+            "streaming": false
+          },
+          {
+            "t": 0.16,
+            "label": "thinking",
+            "streaming": true
+          },
+          {
+            "t": 2.09,
+            "label": "preparing voice",
+            "streaming": false
+          },
+          {
+            "t": 29.86,
+            "label": "speaking",
+            "streaming": false
+          },
+          {
+            "t": 38.21,
+            "label": "preparing voice",
+            "streaming": false
+          },
+          {
+            "t": 39.35,
+            "label": "speaking",
+            "streaming": false
+          },
+          {
+            "t": 42.22,
+            "label": "idle",
+            "streaming": false
+          }
+        ],
+        "tts_requests": 2,
+        "tts_providers": [
+          "kokoro"
+        ],
+        "tts_voices": [
+          "af_heart"
+        ],
+        "tts_ok": 2,
+        "tts_statuses": [
+          200,
+          200
+        ],
+        "audio_play_started": 2,
+        "audio_ended": 2,
+        "audio_rejected": 0,
+        "audio_errors": 0,
+        "first_audio_play_s": 29.29,
+        "audio_starts_s": [
+          29.29,
+          39.36
+        ],
+        "audio_durations": [
+          7.98,
+          2.67
+        ],
+        "audio_end_s": [
+          38.35,
+          42.42
+        ],
+        "audio_overlaps_text_stream": false,
+        "tts_request_starts_s": [
+          2.32,
+          28.8
+        ],
+        "events": [
+          {
+            "name": "tts_request",
+            "t": 2324,
+            "provider": "kokoro",
+            "voice": "af_heart",
+            "chars": 142,
+            "snippet": "The sky appears blue because air molecul"
+          },
+          {
+            "name": "tts_response",
+            "t": 28754,
+            "status": 200,
+            "tts": null,
+            "voice": null,
+            "synth": null,
+            "audio": null
+          },
+          {
+            "name": "tts_request",
+            "t": 28798,
+            "provider": "kokoro",
+            "voice": "af_heart",
+            "chars": 51,
+            "snippet": "filling the atmosphere with a blue hue t"
+          },
+          {
+            "name": "audio_play_called",
+            "t": 28801,
+            "volume": 1
+          },
+          {
+            "name": "audio_play_started",
+            "t": 29292,
+            "duration": 7.98
+          },
+          {
+            "name": "audio_paused",
+            "t": 38348,
+            "currentTime": 7.98,
+            "ended": true
+          },
+          {
+            "name": "audio_ended",
+            "t": 38349,
+            "duration": 7.98
+          },
+          {
+            "name": "tts_response",
+            "t": 39187,
+            "status": 200,
+            "tts": null,
+            "voice": null,
+            "synth": null,
+            "audio": null
+          },
+          {
+            "name": "audio_play_called",
+            "t": 39226,
+            "volume": 1
+          },
+          {
+            "name": "audio_play_started",
+            "t": 39362,
+            "duration": 2.67
+          },
+          {
+            "name": "audio_paused",
+            "t": 42418,
+            "currentTime": 2.67,
+            "ended": true
+          },
+          {
+            "name": "audio_ended",
+            "t": 42418,
+            "duration": 2.67
+          }
+        ],
+        "stopped": false,
+        "stop_at_s": null
+      },
+      "stop_speaking": {
+        "before": {
+          "label": "speaking",
+          "playStarted": 0
+        },
+        "after": {
+          "label": "idle",
+          "hasStopVoice": false,
+          "playStarted": 0,
+          "last_text": "Stopped speaking."
+        },
+        "tts_requests_after_stop": 0,
+        "audio_paused": 1,
+        "audio_ended": 0
+      },
+      "text_only": {
+        "prompt": "Answer using text only. Tell me one fun fact about cats in one short sentence.",
+        "wall_s": 2.8,
+        "final_label": "idle",
+        "final_hint": "Phiona is ready. Type a message or press the microphone.",
+        "voice_error": null,
+        "fallback_button": false,
+        "streaming_at_end": false,
+        "text_chars": 75,
+        "last_text": "Cats can make over 100 different sounds, while dogs can only make about 10.",
+        "first_token_s": 2.32,
+        "last_text_change_s": 2.32,
+        "labels": [
+          {
+            "t": 0.02,
+            "label": "idle",
+            "streaming": false
+          },
+          {
+            "t": 0.19,
+            "label": "thinking",
+            "streaming": true
+          },
+          {
+            "t": 2.32,
+            "label": "idle",
+            "streaming": false
+          }
+        ],
+        "tts_requests": 0,
+        "tts_providers": [],
+        "tts_voices": [],
+        "tts_ok": 0,
+        "tts_statuses": [],
+        "audio_play_started": 0,
+        "audio_ended": 0,
+        "audio_rejected": 0,
+        "audio_errors": 0,
+        "first_audio_play_s": null,
+        "audio_starts_s": [],
+        "audio_durations": [],
+        "audio_end_s": [],
+        "audio_overlaps_text_stream": false,
+        "tts_request_starts_s": [],
+        "events": [],
+        "stopped": false,
+        "stop_at_s": null
+      },
+      "capability": {
+        "prompt": "Do you have voice configured?",
+        "wall_s": 1.3,
+        "final_label": "idle",
+        "final_hint": "Phiona is ready. Type a message or press the microphone.",
+        "voice_error": null,
+        "fallback_button": false,
+        "streaming_at_end": false,
+        "text_chars": 126,
+        "last_text": "Yes, I have voice. Active provider: Kokoro (local, free). Selected voice: af_heart. Provider status: ready. Auto-speak is off.",
+        "first_token_s": 0.19,
+        "last_text_change_s": 0.19,
+        "labels": [
+          {
+            "t": 0.01,
+            "label": "idle",
+            "streaming": false
+          }
+        ],
+        "tts_requests": 0,
+        "tts_providers": [],
+        "tts_voices": [],
+        "tts_ok": 0,
+        "tts_statuses": [],
+        "audio_play_started": 0,
+        "audio_ended": 0,
+        "audio_rejected": 0,
+        "audio_errors": 0,
+        "first_audio_play_s": null,
+        "audio_starts_s": [],
+        "audio_durations": [],
+        "audio_end_s": [],
+        "audio_overlaps_text_stream": false,
+        "tts_request_starts_s": [],
+        "events": [],
+        "stopped": false,
+        "stop_at_s": null
+      }
+    }
+  },
+  "ollama": {
+    "model": "qwen3.5:0.8b",
+    "select": {
+      "ok": true,
+      "footer": "qwen3.5:0.8b \u2318K"
+    },
+    "autospeak_on": "Auto-speak on",
+    "autospeak_off": "Auto-speak off",
+    "autospeak_on_again": "Auto-speak on",
+    "autospeak_off_again": "Auto-speak off",
+    "turns": {
+      "auto_on": {
+        "prompt": "Hello",
+        "wall_s": 76.12,
+        "final_label": "idle",
+        "final_hint": "Phiona is ready. Type a message or press the microphone.",
+        "voice_error": null,
+        "fallback_button": false,
+        "streaming_at_end": false,
+        "text_chars": 113,
+        "last_text": "Hello there! I'm Phiona, your assistant powered by Ollama with the Qwen 3.5:0.8b model. How can I help you today?",
+        "first_token_s": 33.18,
+        "last_text_change_s": 44.22,
+        "labels": [
+          {
+            "t": 0.03,
+            "label": "idle",
+            "streaming": false
+          },
+          {
+            "t": 1.77,
+            "label": "thinking",
+            "streaming": true
+          },
+          {
+            "t": 33.84,
+            "label": "preparing voice",
+            "streaming": true
+          },
+          {
+            "t": 46.38,
+            "label": "speaking",
+            "streaming": false
+          },
+          {
+            "t": 47.65,
+            "label": "preparing voice",
+            "streaming": false
+          },
+          {
+            "t": 66.9,
+            "label": "speaking",
+            "streaming": false
+          },
+          {
+            "t": 73.71,
+            "label": "preparing voice",
+            "streaming": false
+          },
+          {
+            "t": 74.03,
+            "label": "speaking",
+            "streaming": false
+          },
+          {
+            "t": 75.63,
+            "label": "idle",
+            "streaming": false
+          }
+        ],
+        "tts_requests": 3,
+        "tts_providers": [
+          "kokoro"
+        ],
+        "tts_voices": [
+          "af_heart"
+        ],
+        "tts_ok": 3,
+        "tts_statuses": [
+          200,
+          200,
+          200
+        ],
+        "audio_play_started": 3,
+        "audio_ended": 3,
+        "audio_rejected": 0,
+        "audio_errors": 0,
+        "first_audio_play_s": 45.8,
+        "audio_starts_s": [
+          45.8,
+          66.21,
+          74.04
+        ],
+        "audio_durations": [
+          0.94,
+          6.44,
+          1.41
+        ],
+        "audio_end_s": [
+          47.78,
+          73.9,
+          75.77
+        ],
+        "audio_overlaps_text_stream": false,
+        "tts_request_starts_s": [
+          34.03,
+          45.3,
+          65.81
+        ],
+        "events": [
+          {
+            "name": "tts_request",
+            "t": 34026,
+            "provider": "kokoro",
+            "voice": "af_heart",
+            "chars": 12,
+            "snippet": "Hello there!"
+          },
+          {
+            "name": "tts_response",
+            "t": 45281,
+            "status": 200,
+            "tts": null,
+            "voice": null,
+            "synth": null,
+            "audio": null
+          },
+          {
+            "name": "tts_request",
+            "t": 45303,
+            "provider": "kokoro",
+            "voice": "af_heart",
+            "chars": 74,
+            "snippet": "I'm Phiona, your assistant powered by Ol"
+          },
+          {
+            "name": "audio_play_called",
+            "t": 45306,
+            "volume": 1
+          },
+          {
+            "name": "audio_play_started",
+            "t": 45798,
+            "duration": 0.94
+          },
+          {
+            "name": "audio_paused",
+            "t": 47780,
+            "currentTime": 0.94,
+            "ended": true
+          },
+          {
+            "name": "audio_ended",
+            "t": 47781,
+            "duration": 0.94
+          },
+          {
+            "name": "tts_response",
+            "t": 65779,
+            "status": 200,
+            "tts": null,
+            "voice": null,
+            "synth": null,
+            "audio": null
+          },
+          {
+            "name": "tts_request",
+            "t": 65805,
+            "provider": "kokoro",
+            "voice": "af_heart",
+            "chars": 25,
+            "snippet": "How can I help you today?"
+          },
+          {
+            "name": "audio_play_called",
+            "t": 65807,
+            "volume": 1
+          },
+          {
+            "name": "audio_play_started",
+            "t": 66214,
+            "duration": 6.44
+          },
+          {
+            "name": "tts_response",
+            "t": 72220,
+            "status": 200,
+            "tts": null,
+            "voice": null,
+            "synth": null,
+            "audio": null
+          },
+          {
+            "name": "audio_play_called",
+            "t": 73902,
+            "volume": 1
+          },
+          {
+            "name": "audio_paused",
+            "t": 73903,
+            "currentTime": 6.44,
+            "ended": true
+          },
+          {
+            "name": "audio_ended",
+            "t": 73903,
+            "duration": 6.44
+          },
+          {
+            "name": "audio_play_started",
+            "t": 74037,
+            "duration": 1.41
+          },
+          {
+            "name": "audio_paused",
+            "t": 75770,
+            "currentTime": 1.41,
+            "ended": true
+          },
+          {
+            "name": "audio_ended",
+            "t": 75770,
+            "duration": 1.41
+          }
+        ],
+        "stopped": false,
+        "stop_at_s": null
+      },
+      "auto_off": {
+        "prompt": "What is two plus two? Answer in one short sentence.",
+        "wall_s": 12.75,
+        "final_label": "idle",
+        "final_hint": "Phiona is ready. Type a message or press the microphone.",
+        "voice_error": null,
+        "fallback_button": false,
+        "streaming_at_end": false,
+        "text_chars": 25,
+        "last_text": "Two plus two equals four.",
+        "first_token_s": 12.12,
+        "last_text_change_s": 12.12,
+        "labels": [
+          {
+            "t": 0.03,
+            "label": "thinking",
+            "streaming": true
+          },
+          {
+            "t": 12.27,
+            "label": "idle",
+            "streaming": false
+          }
+        ],
+        "tts_requests": 0,
+        "tts_providers": [],
+        "tts_voices": [],
+        "tts_ok": 0,
+        "tts_statuses": [],
+        "audio_play_started": 0,
+        "audio_ended": 0,
+        "audio_rejected": 0,
+        "audio_errors": 0,
+        "first_audio_play_s": null,
+        "audio_starts_s": [],
+        "audio_durations": [],
+        "audio_end_s": [],
+        "audio_overlaps_text_stream": false,
+        "tts_request_starts_s": [],
+        "events": [],
+        "stopped": false,
+        "stop_at_s": null
+      },
+      "say_aloud": {
+        "prompt": "Say your answer aloud. What is the capital of France? Answer in one short sentence.",
+        "wall_s": 22.45,
+        "final_label": "idle",
+        "final_hint": "Phiona is ready. Type a message or press the microphone.",
+        "voice_error": null,
+        "fallback_button": false,
+        "streaming_at_end": false,
+        "text_chars": 31,
+        "last_text": "Paris is the capital of France.",
+        "first_token_s": 9.68,
+        "last_text_change_s": 11.05,
+        "labels": [
+          {
+            "t": 0.06,
+            "label": "thinking",
+            "streaming": true
+          },
+          {
+            "t": 11.05,
+            "label": "preparing voice",
+            "streaming": false
+          },
+          {
+            "t": 19.89,
+            "label": "speaking",
+            "streaming": false
+          },
+          {
+            "t": 21.96,
+            "label": "idle",
+            "streaming": false
+          }
+        ],
+        "tts_requests": 1,
+        "tts_providers": [
+          "kokoro"
+        ],
+        "tts_voices": [
+          "af_heart"
+        ],
+        "tts_ok": 1,
+        "tts_statuses": [
+          200
+        ],
+        "audio_play_started": 1,
+        "audio_ended": 1,
+        "audio_rejected": 0,
+        "audio_errors": 0,
+        "first_audio_play_s": 19.34,
+        "audio_starts_s": [
+          19.34
+        ],
+        "audio_durations": [
+          1.81
+        ],
+        "audio_end_s": [
+          22.12
+        ],
+        "audio_overlaps_text_stream": false,
+        "tts_request_starts_s": [
+          11.22
+        ],
+        "events": [
+          {
+            "name": "tts_request",
+            "t": 11225,
+            "provider": "kokoro",
+            "voice": "af_heart",
+            "chars": 31,
+            "snippet": "Paris is the capital of France."
+          },
+          {
+            "name": "tts_response",
+            "t": 18923,
+            "status": 200,
+            "tts": null,
+            "voice": null,
+            "synth": null,
+            "audio": null
+          },
+          {
+            "name": "audio_play_called",
+            "t": 18934,
+            "volume": 1
+          },
+          {
+            "name": "audio_play_started",
+            "t": 19345,
+            "duration": 1.81
+          },
+          {
+            "name": "audio_paused",
+            "t": 22120,
+            "currentTime": 1.81,
+            "ended": true
+          },
+          {
+            "name": "audio_ended",
+            "t": 22120,
+            "duration": 1.81
+          }
+        ],
+        "stopped": false,
+        "stop_at_s": null
+      },
+      "read_previous": {
+        "prompt": "Read your previous response aloud.",
+        "wall_s": 10.97,
+        "final_label": "idle",
+        "final_hint": "Phiona is ready. Type a message or press the microphone.",
+        "voice_error": null,
+        "fallback_button": false,
+        "streaming_at_end": false,
+        "text_chars": 31,
+        "last_text": "Paris is the capital of France.",
+        "first_token_s": 0.03,
+        "last_text_change_s": 0.03,
+        "labels": [
+          {
+            "t": 0.03,
+            "label": "preparing voice",
+            "streaming": false
+          },
+          {
+            "t": 8.4,
+            "label": "speaking",
+            "streaming": false
+          },
+          {
+            "t": 10.5,
+            "label": "idle",
+            "streaming": false
+          }
+        ],
+        "tts_requests": 1,
+        "tts_providers": [
+          "kokoro"
+        ],
+        "tts_voices": [
+          "af_heart"
+        ],
+        "tts_ok": 1,
+        "tts_statuses": [
+          200
+        ],
+        "audio_play_started": 1,
+        "audio_ended": 1,
+        "audio_rejected": 0,
+        "audio_errors": 0,
+        "first_audio_play_s": 7.89,
+        "audio_starts_s": [
+          7.89
+        ],
+        "audio_durations": [
+          1.81
+        ],
+        "audio_end_s": [
+          10.74
+        ],
+        "audio_overlaps_text_stream": false,
+        "tts_request_starts_s": [
+          0.23
+        ],
+        "events": [
+          {
+            "name": "tts_request",
+            "t": 233,
+            "provider": "kokoro",
+            "voice": "af_heart",
+            "chars": 31,
+            "snippet": "Paris is the capital of France."
+          },
+          {
+            "name": "tts_response",
+            "t": 7709,
+            "status": 200,
+            "tts": null,
+            "voice": null,
+            "synth": null,
+            "audio": null
+          },
+          {
+            "name": "audio_play_called",
+            "t": 7734,
+            "volume": 1
+          },
+          {
+            "name": "audio_play_started",
+            "t": 7894,
+            "duration": 1.81
+          },
+          {
+            "name": "audio_paused",
+            "t": 10741,
+            "currentTime": 1.81,
+            "ended": true
+          },
+          {
+            "name": "audio_ended",
+            "t": 10741,
+            "duration": 1.81
+          }
+        ],
+        "stopped": false,
+        "stop_at_s": null
+      },
+      "speak_for_stop": {
+        "prompt": "Say your answer aloud in about 30 words: why is the sky blue?",
+        "wall_s": 58.99,
+        "final_label": "idle",
+        "final_hint": "Phiona is ready. Type a message or press the microphone.",
+        "voice_error": null,
+        "fallback_button": false,
+        "streaming_at_end": false,
+        "text_chars": 190,
+        "last_text": "The sky appears blue because sunlight scatters off the earth's atmosphere into our eyes, making the sky look blue while the ground and oceans reflect that same light. It's a beautiful sight!",
+        "first_token_s": 11.57,
+        "last_text_change_s": 20.95,
+        "labels": [
+          {
+            "t": 0.01,
+            "label": "idle",
+            "streaming": false
+          },
+          {
+            "t": 0.17,
+            "label": "thinking",
+            "streaming": true
+          },
+          {
+            "t": 16.81,
+            "label": "preparing voice",
+            "streaming": true
+          },
+          {
+            "t": 46.81,
+            "label": "speaking",
+            "streaming": false
+          },
+          {
+            "t": 56.72,
+            "label": "preparing voice",
+            "streaming": false
+          },
+          {
+            "t": 57.05,
+            "label": "speaking",
+            "streaming": false
+          },
+          {
+            "t": 58.5,
+            "label": "idle",
+            "streaming": false
+          }
+        ],
+        "tts_requests": 2,
+        "tts_providers": [
+          "kokoro"
+        ],
+        "tts_voices": [
+          "af_heart"
+        ],
+        "tts_ok": 2,
+        "tts_statuses": [
+          200,
+          200
+        ],
+        "audio_play_started": 2,
+        "audio_ended": 2,
+        "audio_rejected": 0,
+        "audio_errors": 0,
+        "first_audio_play_s": 46.25,
+        "audio_starts_s": [
+          46.25,
+          57.07
+        ],
+        "audio_durations": [
+          9.56,
+          1.3
+        ],
+        "audio_end_s": [
+          56.93,
+          58.69
+        ],
+        "audio_overlaps_text_stream": false,
+        "tts_request_starts_s": [
+          17.01,
+          45.8
+        ],
+        "events": [
+          {
+            "name": "tts_request",
+            "t": 17014,
+            "provider": "kokoro",
+            "voice": "af_heart",
+            "chars": 166,
+            "snippet": "The sky appears blue because sunlight sc"
+          },
+          {
+            "name": "tts_response",
+            "t": 45770,
+            "status": 200,
+            "tts": null,
+            "voice": null,
+            "synth": null,
+            "audio": null
+          },
+          {
+            "name": "tts_request",
+            "t": 45803,
+            "provider": "kokoro",
+            "voice": "af_heart",
+            "chars": 23,
+            "snippet": "It's a beautiful sight!"
+          },
+          {
+            "name": "audio_play_called",
+            "t": 45805,
+            "volume": 1
+          },
+          {
+            "name": "audio_play_started",
+            "t": 46251,
+            "duration": 9.56
+          },
+          {
+            "name": "tts_response",
+            "t": 50492,
+            "status": 200,
+            "tts": null,
+            "voice": null,
+            "synth": null,
+            "audio": null
+          },
+          {
+            "name": "audio_play_called",
+            "t": 56934,
+            "volume": 1
+          },
+          {
+            "name": "audio_paused",
+            "t": 56934,
+            "currentTime": 9.56,
+            "ended": true
+          },
+          {
+            "name": "audio_ended",
+            "t": 56934,
+            "duration": 9.56
+          },
+          {
+            "name": "audio_play_started",
+            "t": 57073,
+            "duration": 1.3
+          },
+          {
+            "name": "audio_paused",
+            "t": 58688,
+            "currentTime": 1.3,
+            "ended": true
+          },
+          {
+            "name": "audio_ended",
+            "t": 58688,
+            "duration": 1.3
+          }
+        ],
+        "stopped": false,
+        "stop_at_s": null
+      },
+      "stop_speaking": {
+        "before": {
+          "label": "speaking",
+          "playStarted": 0
+        },
+        "after": {
+          "label": "idle",
+          "hasStopVoice": false,
+          "playStarted": 0,
+          "last_text": "Stopped speaking."
+        },
+        "tts_requests_after_stop": 0,
+        "audio_paused": 1,
+        "audio_ended": 0
+      },
+      "text_only": {
+        "prompt": "Answer using text only. Tell me one fun fact about cats in one short sentence.",
+        "wall_s": 16.72,
+        "final_label": "idle",
+        "final_hint": "Phiona is ready. Type a message or press the microphone.",
+        "voice_error": null,
+        "fallback_button": false,
+        "streaming_at_end": false,
+        "text_chars": 70,
+        "last_text": "Here is the fun fact: Cats have the most expensive ears of any mammal!",
+        "first_token_s": 12.44,
+        "last_text_change_s": 16.26,
+        "labels": [
+          {
+            "t": 0.04,
+            "label": "idle",
+            "streaming": false
+          },
+          {
+            "t": 0.19,
+            "label": "thinking",
+            "streaming": true
+          },
+          {
+            "t": 16.26,
+            "label": "idle",
+            "streaming": false
+          }
+        ],
+        "tts_requests": 0,
+        "tts_providers": [],
+        "tts_voices": [],
+        "tts_ok": 0,
+        "tts_statuses": [],
+        "audio_play_started": 0,
+        "audio_ended": 0,
+        "audio_rejected": 0,
+        "audio_errors": 0,
+        "first_audio_play_s": null,
+        "audio_starts_s": [],
+        "audio_durations": [],
+        "audio_end_s": [],
+        "audio_overlaps_text_stream": false,
+        "tts_request_starts_s": [],
+        "events": [],
+        "stopped": false,
+        "stop_at_s": null
+      },
+      "capability": {
+        "prompt": "Do you have voice configured?",
+        "wall_s": 1.3,
+        "final_label": "idle",
+        "final_hint": "Phiona is ready. Type a message or press the microphone.",
+        "voice_error": null,
+        "fallback_button": false,
+        "streaming_at_end": false,
+        "text_chars": 126,
+        "last_text": "Yes, I have voice. Active provider: Kokoro (local, free). Selected voice: af_heart. Provider status: ready. Auto-speak is off.",
+        "first_token_s": 0.17,
+        "last_text_change_s": 0.17,
+        "labels": [
+          {
+            "t": 0.02,
+            "label": "idle",
+            "streaming": false
+          }
+        ],
+        "tts_requests": 0,
+        "tts_providers": [],
+        "tts_voices": [],
+        "tts_ok": 0,
+        "tts_statuses": [],
+        "audio_play_started": 0,
+        "audio_ended": 0,
+        "audio_rejected": 0,
+        "audio_errors": 0,
+        "first_audio_play_s": null,
+        "audio_starts_s": [],
+        "audio_durations": [],
+        "audio_end_s": [],
+        "audio_overlaps_text_stream": false,
+        "tts_request_starts_s": [],
+        "events": [],
+        "stopped": false,
+        "stop_at_s": null
+      }
+    }
+  },
+  "paid_elevenlabs_request": false
+}

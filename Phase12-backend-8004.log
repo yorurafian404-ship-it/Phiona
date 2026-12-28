@@ -1,0 +1,33 @@
+[33mA new version of OpenJarvis is available (v1.0.2 → v1.0.4)
+Update: pip install --upgrade openjarvis
+Or run: jarvis self-update[0m
+
+   ╭─────╮       ___                  _                 _    
+  ╱ ╭───╮ ╲    / _ \ _ __  ___ _ _  | | __ _ _ ___  _(_)___
+ │  │ ◉ │  │  | | | | '_ \/ -_) ' \ | |/ _` | '_\ V /| (_-<
+  ╲ ╰───╯ ╱    \___/| .__/\___|_||_||_|\__,_|_|  \_/ |_/__/
+   ╰─────╯          |_|     Private AI on your machine
+
+  Speech: faster-whisper
+WARNING openjarvis.system.builder: Failed to resolve memory backend: No module named 'openjarvis_rust'
+  Scheduler: active
+Starting OpenJarvis API server
+  Engine: ollama
+  Model:  qwen3.5:4b
+  Agent:  simple
+  URL:    http://127.0.0.1:8004
+INFO:     Started server process [7064]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8004 (Press CTRL+C to quit)
+INFO:     127.0.0.1:61901 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61902 - "GET /v1/phiona/voice/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61904 - "GET /v1/phiona/voice/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51421 - "POST /v1/phiona/voice/synthesize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51430 - "POST /v1/phiona/voice/synthesize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51184 - "POST /v1/phiona/voice/synthesize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55671 - "POST /v1/phiona/voice/synthesize HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64425 - "GET /v1/system/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64428 - "GET /v1/system/activity?limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64429 - "GET /v1/approvals/pending HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64430 - "GET /v1/phiona/voice/status HTTP/1.1" 200 OK

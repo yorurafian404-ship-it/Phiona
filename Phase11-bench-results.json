@@ -1,0 +1,183 @@
+{
+  "hardware": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "import_seconds": 0.587,
+  "ram_before_mb": null,
+  "status_before_load": "not_loaded",
+  "init_seconds_including_warmup": 4.382,
+  "model_load_seconds": 3.034,
+  "warmup_seconds": 1.347,
+  "ram_after_load_mb": null,
+  "status_after_load": "ready",
+  "ensure_loaded_again_seconds": 0.0,
+  "word_counts": {
+    "greeting": 7,
+    "three_sentences": 17,
+    "long_500_words": 469
+  },
+  "latency": {
+    "greeting": {
+      "chars": 32,
+      "first_synth_s": 2.178,
+      "first_audio_s": 1.792,
+      "first_rtf": 1.215,
+      "second_synth_s": 2.109,
+      "second_audio_s": 1.792,
+      "second_rtf": 1.177,
+      "audio_bytes": 86060,
+      "sample_rate": 24000
+    },
+    "three_sentences": {
+      "chars": 96,
+      "first_synth_s": 5.081,
+      "first_audio_s": 5.227,
+      "first_rtf": 0.972,
+      "second_synth_s": 4.793,
+      "second_audio_s": 5.227,
+      "second_rtf": 0.917,
+      "audio_bytes": 250924,
+      "sample_rate": 24000
+    },
+    "long_500_words": {
+      "sentence_count": 34,
+      "first_sentence": {
+        "chars": 81,
+        "synth_s": 4.684,
+        "audio_s": 5.227,
+        "rtf": 0.896
+      },
+      "later_sentences": [
+        {
+          "chars": 77,
+          "synth_s": 4.059,
+          "audio_s": 4.523,
+          "rtf": 0.897
+        },
+        {
+          "chars": 74,
+          "synth_s": 4.294,
+          "audio_s": 4.139,
+          "rtf": 1.037
+        },
+        {
+          "chars": 81,
+          "synth_s": 4.835,
+          "audio_s": 4.651,
+          "rtf": 1.04
+        },
+        {
+          "chars": 65,
+          "synth_s": 3.629,
+          "audio_s": 3.52,
+          "rtf": 1.031
+        },
+        {
+          "chars": 81,
+          "synth_s": 4.881,
+          "audio_s": 5.376,
+          "rtf": 0.908
+        }
+      ],
+      "all_sentence_synth_s": 26.382,
+      "ram_mb": null
+    }
+  },
+  "consecutive_turns_synth_s": [
+    1.721,
+    1.71,
+    2.221,
+    2.274,
+    2.376
+  ],
+  "ram_after_all_mb": null,
+  "speed": {
+    "0.9": {
+      "synth_s": 5.686,
+      "audio_s": 5.525,
+      "rtf": 1.029
+    },
+    "1.0": {
+      "synth_s": 6.416,
+      "audio_s": 5.227,
+      "rtf": 1.228
+    },
+    "1.15": {
+      "synth_s": 5.292,
+      "audio_s": 4.971,
+      "rtf": 1.065
+    }
+  },
+  "voices": [
+    {
+      "id": "af_heart",
+      "label": "Heart \u2014 US female, warm and soft (default)",
+      "synth_s": 5.493,
+      "audio_s": 5.227,
+      "rtf": 1.051,
+      "mean_f0_hz": 203.4
+    },
+    {
+      "id": "af_bella",
+      "label": "Bella \u2014 US female, bright and clear",
+      "synth_s": 6.89,
+      "audio_s": 5.376,
+      "rtf": 1.282,
+      "mean_f0_hz": 205.1
+    },
+    {
+      "id": "af_nicole",
+      "label": "Nicole \u2014 US female, soft and breathy",
+      "synth_s": 9.235,
+      "audio_s": 8.256,
+      "rtf": 1.119,
+      "mean_f0_hz": 158.9
+    },
+    {
+      "id": "af_sarah",
+      "label": "Sarah \u2014 US female, calm and clear",
+      "synth_s": 5.987,
+      "audio_s": 5.248,
+      "rtf": 1.141,
+      "mean_f0_hz": 193.5
+    },
+    {
+      "id": "af_aoede",
+      "label": "Aoede \u2014 US female, gentle and relaxed",
+      "synth_s": 5.829,
+      "audio_s": 5.013,
+      "rtf": 1.163,
+      "mean_f0_hz": 186.8
+    },
+    {
+      "id": "af_kore",
+      "label": "Kore \u2014 US female, light and natural",
+      "synth_s": 6.344,
+      "audio_s": 5.419,
+      "rtf": 1.171,
+      "mean_f0_hz": 150.5
+    },
+    {
+      "id": "af_sky",
+      "label": "Sky \u2014 US female, young and soft",
+      "synth_s": 6.53,
+      "audio_s": 5.099,
+      "rtf": 1.281,
+      "mean_f0_hz": 164.4
+    },
+    {
+      "id": "bf_emma",
+      "label": "Emma \u2014 UK female, soft and warm",
+      "synth_s": 6.222,
+      "audio_s": 4.8,
+      "rtf": 1.296,
+      "mean_f0_hz": 179.1
+    },
+    {
+      "id": "bf_isabella",
+      "label": "Isabella \u2014 UK female, clear and calm",
+      "synth_s": 5.765,
+      "audio_s": 4.907,
+      "rtf": 1.175,
+      "mean_f0_hz": 203.4
+    }
+  ]
+}

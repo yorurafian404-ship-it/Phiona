@@ -1,0 +1,201 @@
+{
+  "chat_page_ready": true,
+  "settings_page_ready": true,
+  "settings_snapshot": {
+    "has_provider": true,
+    "has_voice": true,
+    "has_speed": true,
+    "has_volume": true,
+    "has_test": true,
+    "has_model_status": true,
+    "has_el_status": true,
+    "has_autospeak": true,
+    "has_continuous": true,
+    "status_text": "Phiona qwen3.5:4b \u2318K No conversations yet Chat Dashboard Data Sources Agents Logs Settings Get Started Settings App preferences \u2014 appearance, model defaults, keyboard shortcuts, and data management. Appearance Theme Choo",
+    "tts_provider_select": {
+      "value": "kokoro",
+      "options": [
+        "Kokoro (local, free)",
+        "ElevenLabs (Jessica backup, paid)"
+      ]
+    },
+    "kokoro_voice_select": {
+      "value": "af_heart",
+      "options": [
+        "Heart \u2014 US female, warm and soft (default)",
+        "Bella \u2014 US female, bright and clear",
+        "Nicole \u2014 US female, soft and breathy",
+        "Sarah \u2014 US female, calm and clear",
+        "Aoede \u2014 US female, gentle and relaxed",
+        "Kore \u2014 US female, light and natural",
+        "Sky \u2014 US female, young and soft",
+        "Emma \u2014 UK female, soft and warm",
+        "Isabella \u2014 UK female, clear and calm",
+        "Michael \u2014 US male, calm",
+        "Adam \u2014 US male, clear",
+        "George \u2014 UK male, calm"
+      ]
+    },
+    "ranges": [
+      "5",
+      "0.1",
+      "2048",
+      "0.7",
+      "512",
+      "1",
+      "1",
+      "3000"
+    ],
+    "el_configured_text": "ElevenLabs backup status\nJessica voice \u00b7 eleven_turbo_v2_5\nConfigured (backup ready)\nSpeech-to-Text\nEnable microphone input for voice dictation\nContinuous Conversation Mode\nListen, ans"
+  },
+  "test_voice_events": [
+    {
+      "name": "tts_request",
+      "t": 6596,
+      "provider": "kokoro",
+      "voice": "af_heart",
+      "chars": 40
+    },
+    {
+      "name": "tts_response",
+      "t": 10825,
+      "status": 200,
+      "provider": "kokoro",
+      "voice": "af_heart",
+      "synth_s": "3.705",
+      "audio_s": "2.645"
+    },
+    {
+      "name": "tts_blob",
+      "t": 10826,
+      "bytes": 127020,
+      "type": "audio/wav"
+    },
+    {
+      "name": "audio_play_called",
+      "t": 10827,
+      "volume": 1
+    },
+    {
+      "name": "audio_play_started",
+      "t": 10868,
+      "duration": 2.65
+    },
+    {
+      "name": "audio_ended",
+      "t": 13595,
+      "duration": 2.65
+    }
+  ],
+  "test_voice_error_text": null,
+  "chat_ready_for_send": true,
+  "chat_turn": {
+    "wall_total_s": 23.81,
+    "speaking_seen": true,
+    "final_state": {
+      "len": 32,
+      "text": "Hello! How can I help you today?",
+      "stopBtn": false,
+      "speaking": false,
+      "ttsReqs": 2,
+      "ttsRes": 2,
+      "ended": 2,
+      "voiceError": null
+    },
+    "voice_error": null,
+    "events": [
+      {
+        "name": "tts_request",
+        "t": 23404,
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "chars": 6
+      },
+      {
+        "name": "tts_response",
+        "t": 26171,
+        "status": 200,
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "synth_s": "1.894",
+        "audio_s": "0.789"
+      },
+      {
+        "name": "tts_blob",
+        "t": 26172,
+        "bytes": 37932,
+        "type": "audio/wav"
+      },
+      {
+        "name": "tts_request",
+        "t": 26174,
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "chars": 25
+      },
+      {
+        "name": "audio_play_called",
+        "t": 26175,
+        "volume": 1
+      },
+      {
+        "name": "audio_play_started",
+        "t": 26210,
+        "duration": 0.79
+      },
+      {
+        "name": "audio_ended",
+        "t": 27060,
+        "duration": 0.79
+      },
+      {
+        "name": "tts_response",
+        "t": 29308,
+        "status": 200,
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "synth_s": "2.86",
+        "audio_s": "1.408"
+      },
+      {
+        "name": "tts_blob",
+        "t": 29327,
+        "bytes": 67628,
+        "type": "audio/wav"
+      },
+      {
+        "name": "audio_play_called",
+        "t": 29329,
+        "volume": 1
+      },
+      {
+        "name": "audio_play_started",
+        "t": 29380,
+        "duration": 1.41
+      },
+      {
+        "name": "audio_ended",
+        "t": 30852,
+        "duration": 1.41
+      }
+    ],
+    "timings": {
+      "theme": "dark",
+      "apiUrl": "",
+      "fontSize": "default",
+      "defaultModel": "qwen3.5:0.8b",
+      "defaultAgent": "",
+      "temperature": 0.7,
+      "maxTokens": 512,
+      "speechEnabled": true,
+      "autoSpeak": true,
+      "continuousConversation": false,
+      "silenceMs": 3000,
+      "ttsProvider": "kokoro",
+      "kokoroVoice": "af_heart",
+      "ttsSpeed": 1,
+      "ttsVolume": 1,
+      "autoMode": true
+    }
+  }
+}

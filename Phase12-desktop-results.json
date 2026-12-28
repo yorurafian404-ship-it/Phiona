@@ -1,0 +1,2027 @@
+{
+  "desktop_target": "http://tauri.localhost/",
+  "title": "Phiona",
+  "tauri": true,
+  "original_settings": "{\"theme\":\"dark\",\"apiUrl\":\"\",\"fontSize\":\"default\",\"defaultModel\":\"\",\"defaultAgent\":\"\",\"temperature\":0.7,\"maxTokens\":32768,\"speechEnabled\":true,\"autoSpeak\":true,\"continuousConversation\":true,\"silenceMs\":3000,\"ttsProvider\":\"kokoro\",\"kokoroVoice\":\"af_heart\",\"ttsSpeed\":1,\"ttsVolume\":1,\"autoMode\":true}",
+  "settings_opened": true,
+  "settings": {
+    "has_provider": true,
+    "has_voice": true,
+    "has_speed": true,
+    "has_volume": true,
+    "has_status": true,
+    "has_test": true,
+    "has_el_backup": true,
+    "autospeak_row": "Auto-speak responses Read assistant replies aloud with the selected voice TTS provider Kokoro runs locally and free. ElevenLabs is the paid ",
+    "provider_select": {
+      "value": "kokoro",
+      "options": [
+        "Kokoro (local, free)",
+        "ElevenLabs (Jessica backup, paid)"
+      ]
+    },
+    "voice_select": {
+      "value": "af_heart",
+      "options": [
+        "Heart \u2014 US female, warm and soft (default)",
+        "Jessica \u2014 US female, clear and friendly",
+        "Bella \u2014 US female, bright and clear",
+        "Nova \u2014 US female, smooth and even",
+        "Alloy \u2014 US female, neutral and steady",
+        "River \u2014 US female, calm and low",
+        "Nicole \u2014 US female, soft and breathy",
+        "Sarah \u2014 US female, calm and clear",
+        "Aoede \u2014 US female, gentle and relaxed",
+        "Kore \u2014 US female, light and natural",
+        "Sky \u2014 US female, young and soft",
+        "Emma \u2014 UK female, soft and warm",
+        "Isabella \u2014 UK female, clear and calm",
+        "Alice \u2014 UK female, light and clear",
+        "Lily \u2014 UK female, soft and gentle",
+        "Michael \u2014 US male, calm",
+        "Adam \u2014 US male, clear",
+        "George \u2014 UK male, calm"
+      ]
+    },
+    "ranges": [
+      "5",
+      "0.1",
+      "8192",
+      "0.7",
+      "32768",
+      "1",
+      "1",
+      "3000"
+    ],
+    "kokoro_status_row": "Kokoro model status Local model, loaded once and reused. No internet needed after download. Ready \u00b7 loaded in 11.28s \u00b7 310.5 MB ElevenLabs backup status Jessica",
+    "el_row": "ElevenLabs backup status Jessica voice \u00b7 eleven_turbo_v2_5 Configured (backup ready) Speech-to-Text Enable microphone input for voice dictation Continuous Conve",
+    "af_jessica_listed": true,
+    "has_jessica_in_orb_or_chat": false
+  },
+  "test_voice": {
+    "events": [
+      {
+        "name": "tts_request",
+        "t": 10,
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "chars": 40,
+        "snippet": "Hello. I am Phiona. This is how I sound."
+      },
+      {
+        "name": "tts_response",
+        "t": 10682,
+        "status": 200,
+        "tts": null,
+        "voice": null,
+        "synth": null,
+        "audio": null
+      },
+      {
+        "name": "audio_play_called",
+        "t": 10691,
+        "volume": 1
+      },
+      {
+        "name": "audio_play_started",
+        "t": 11159,
+        "duration": 2.65
+      },
+      {
+        "name": "audio_paused",
+        "t": 14911,
+        "currentTime": 2.65,
+        "ended": true
+      },
+      {
+        "name": "audio_ended",
+        "t": 14913,
+        "duration": 2.65
+      }
+    ],
+    "error_text": null
+  },
+  "switch": {
+    "elevenlabs": {
+      "set_result": {
+        "ok": true,
+        "value": "elevenlabs"
+      },
+      "stored_provider": "elevenlabs",
+      "tts_requests_made": 0
+    },
+    "kokoro": {
+      "set_result": {
+        "ok": true,
+        "value": "kokoro"
+      },
+      "stored_provider": "kokoro",
+      "tts_requests_made": 0
+    },
+    "paid_request_made": false
+  },
+  "chat_ready": true,
+  "fallback_click": {
+    "clicked": true,
+    "stored_provider": "elevenlabs",
+    "tts_requests_made_by_click": 0
+  },
+  "turns": {
+    "greeting": {
+      "prompt": "Hello",
+      "wall_s": 16.79,
+      "final_label": "idle",
+      "final_hint": "Phiona is ready. Type a message or press the microphone.",
+      "voice_error": null,
+      "fallback_button": false,
+      "streaming_at_end": false,
+      "text_chars": 32,
+      "first_token_s": 3.29,
+      "last_text_change_s": 3.29,
+      "labels": [
+        {
+          "t": 0.04,
+          "label": "thinking",
+          "streaming": true
+        },
+        {
+          "t": 3.29,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 8.64,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 10.0,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 14.66,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 16.3,
+          "label": "idle",
+          "streaming": false
+        }
+      ],
+      "tts_requests": 2,
+      "tts_providers": [
+        "kokoro"
+      ],
+      "tts_voices": [
+        "af_heart"
+      ],
+      "tts_ok": 2,
+      "tts_statuses": [
+        200,
+        200
+      ],
+      "audio_play_started": 2,
+      "audio_ended": 2,
+      "audio_rejected": 0,
+      "audio_errors": 0,
+      "first_audio_play_s": 7.91,
+      "audio_starts_s": [
+        7.91,
+        14.54
+      ],
+      "audio_durations": [
+        0.79,
+        1.41
+      ],
+      "audio_end_s": [
+        10.21,
+        16.54
+      ],
+      "audio_overlaps_text_stream": false,
+      "tts_request_starts_s": [
+        3.31,
+        7.75
+      ],
+      "events": [
+        {
+          "name": "tts_request",
+          "t": 3309,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 6,
+          "snippet": "Hello!"
+        },
+        {
+          "name": "tts_response",
+          "t": 7730,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "tts_request",
+          "t": 7745,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 25,
+          "snippet": "How can I help you today?"
+        },
+        {
+          "name": "audio_play_called",
+          "t": 7748,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 7913,
+          "duration": 0.79
+        },
+        {
+          "name": "audio_paused",
+          "t": 10212,
+          "currentTime": 0.79,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 10213,
+          "duration": 0.79
+        },
+        {
+          "name": "tts_response",
+          "t": 14359,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "audio_play_called",
+          "t": 14383,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 14542,
+          "duration": 1.41
+        },
+        {
+          "name": "audio_paused",
+          "t": 16538,
+          "currentTime": 1.41,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 16538,
+          "duration": 1.41
+        }
+      ],
+      "stopped": false,
+      "stop_at_s": null
+    },
+    "three_sentences": {
+      "prompt": "Give me three short facts about the moon. Use exactly three sentences.",
+      "wall_s": 96.73,
+      "final_label": "idle",
+      "final_hint": "Phiona is ready. Type a message or press the microphone.",
+      "voice_error": null,
+      "fallback_button": false,
+      "streaming_at_end": false,
+      "text_chars": 308,
+      "first_token_s": 4.38,
+      "last_text_change_s": 5.15,
+      "labels": [
+        {
+          "t": 0.04,
+          "label": "thinking",
+          "streaming": true
+        },
+        {
+          "t": 4.38,
+          "label": "preparing voice",
+          "streaming": true
+        },
+        {
+          "t": 37.61,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 46.74,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 63.48,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 70.69,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 88.64,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 96.26,
+          "label": "idle",
+          "streaming": false
+        }
+      ],
+      "tts_requests": 3,
+      "tts_providers": [
+        "kokoro"
+      ],
+      "tts_voices": [
+        "af_heart"
+      ],
+      "tts_ok": 3,
+      "tts_statuses": [
+        200,
+        200,
+        200
+      ],
+      "audio_play_started": 3,
+      "audio_ended": 3,
+      "audio_rejected": 0,
+      "audio_errors": 0,
+      "first_audio_play_s": 36.46,
+      "audio_starts_s": [
+        36.46,
+        62.39,
+        87.96
+      ],
+      "audio_durations": [
+        8.64,
+        6.74,
+        7.23
+      ],
+      "audio_end_s": [
+        47.01,
+        70.95,
+        96.53
+      ],
+      "audio_overlaps_text_stream": false,
+      "tts_request_starts_s": [
+        4.36,
+        35.98,
+        62.17
+      ],
+      "events": [
+        {
+          "name": "tts_request",
+          "t": 4360,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 88,
+          "snippet": "The moon is about 384,400 km from Earth "
+        },
+        {
+          "name": "tts_response",
+          "t": 35948,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "tts_request",
+          "t": 35980,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 107,
+          "snippet": "Its surface features include vast basalt"
+        },
+        {
+          "name": "audio_play_called",
+          "t": 35983,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 36460,
+          "duration": 8.64
+        },
+        {
+          "name": "audio_paused",
+          "t": 46988,
+          "currentTime": 8.64,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 47012,
+          "duration": 8.64
+        },
+        {
+          "name": "tts_response",
+          "t": 62135,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "tts_request",
+          "t": 62175,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 111,
+          "snippet": "The moon\u2019s gravity is only about 1/6th t"
+        },
+        {
+          "name": "audio_play_called",
+          "t": 62178,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 62392,
+          "duration": 6.74
+        },
+        {
+          "name": "audio_paused",
+          "t": 70931,
+          "currentTime": 6.74,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 70953,
+          "duration": 6.74
+        },
+        {
+          "name": "tts_response",
+          "t": 87577,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "audio_play_called",
+          "t": 87601,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 87962,
+          "duration": 7.23
+        },
+        {
+          "name": "audio_paused",
+          "t": 96510,
+          "currentTime": 7.23,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 96532,
+          "duration": 7.23
+        }
+      ],
+      "stopped": false,
+      "stop_at_s": null
+    },
+    "long_answer": {
+      "prompt": "Explain in about 120 words how rain forms. Use several short sentences.",
+      "wall_s": 221.41,
+      "final_label": "idle",
+      "final_hint": "Phiona is ready. Type a message or press the microphone.",
+      "voice_error": null,
+      "fallback_button": false,
+      "streaming_at_end": false,
+      "text_chars": 800,
+      "first_token_s": 5.99,
+      "last_text_change_s": 5.99,
+      "labels": [
+        {
+          "t": 0.01,
+          "label": "thinking",
+          "streaming": true
+        },
+        {
+          "t": 5.99,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 16.27,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 19.71,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 28.39,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 31.2,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 36.65,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 38.85,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 50.22,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 53.87,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 66.86,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 70.86,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 78.5,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 81.42,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 93.39,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 96.63,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 104.08,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 106.35,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 119.36,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 123.34,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 134.56,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 138.55,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 152.43,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 157.34,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 166.52,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 170.28,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 183.91,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 188.64,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 204.32,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 209.47,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 217.5,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 220.92,
+          "label": "idle",
+          "streaming": false
+        }
+      ],
+      "tts_requests": 15,
+      "tts_providers": [
+        "kokoro"
+      ],
+      "tts_voices": [
+        "af_heart"
+      ],
+      "tts_ok": 15,
+      "tts_statuses": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "audio_play_started": 15,
+      "audio_ended": 15,
+      "audio_rejected": 0,
+      "audio_errors": 0,
+      "first_audio_play_s": 15.47,
+      "audio_starts_s": [
+        15.47,
+        27.55,
+        36.36,
+        49.06,
+        65.71,
+        77.4,
+        92.0,
+        103.04,
+        118.26,
+        133.68,
+        151.28,
+        165.64,
+        182.81,
+        203.33,
+        216.73
+      ],
+      "audio_durations": [
+        2.86,
+        2.33,
+        1.66,
+        3.05,
+        3.54,
+        2.39,
+        2.71,
+        1.79,
+        3.5,
+        3.54,
+        4.35,
+        3.2,
+        4.14,
+        4.71,
+        2.94
+      ],
+      "audio_end_s": [
+        19.92,
+        31.45,
+        39.12,
+        54.05,
+        71.11,
+        81.68,
+        96.9,
+        106.62,
+        123.61,
+        138.81,
+        157.56,
+        170.49,
+        188.84,
+        209.7,
+        221.16
+      ],
+      "audio_overlaps_text_stream": false,
+      "tts_request_starts_s": [
+        3.29,
+        15.07,
+        27.34,
+        36.16,
+        48.85,
+        65.51,
+        77.14,
+        91.81,
+        102.86,
+        118.06,
+        133.51,
+        151.11,
+        165.49,
+        182.59,
+        203.09
+      ],
+      "events": [
+        {
+          "name": "tts_request",
+          "t": 3295,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 48,
+          "snippet": "Water evaporates from oceans, lakes, and"
+        },
+        {
+          "name": "tts_response",
+          "t": 15052,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "tts_request",
+          "t": 15070,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 38,
+          "snippet": "It rises into the atmosphere as vapor."
+        },
+        {
+          "name": "audio_play_called",
+          "t": 15074,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 15474,
+          "duration": 2.86
+        },
+        {
+          "name": "audio_paused",
+          "t": 19890,
+          "currentTime": 2.86,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 19922,
+          "duration": 2.86
+        },
+        {
+          "name": "tts_response",
+          "t": 27321,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "tts_request",
+          "t": 27343,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 28,
+          "snippet": "As it climbs, the air cools."
+        },
+        {
+          "name": "audio_play_called",
+          "t": 27350,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 27545,
+          "duration": 2.33
+        },
+        {
+          "name": "audio_paused",
+          "t": 31448,
+          "currentTime": 2.33,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 31448,
+          "duration": 2.33
+        },
+        {
+          "name": "tts_response",
+          "t": 36148,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "tts_request",
+          "t": 36163,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 50,
+          "snippet": "Cool air holds less water, so the vapor "
+        },
+        {
+          "name": "audio_play_called",
+          "t": 36169,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 36361,
+          "duration": 1.66
+        },
+        {
+          "name": "audio_paused",
+          "t": 39122,
+          "currentTime": 1.66,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 39122,
+          "duration": 1.66
+        },
+        {
+          "name": "tts_response",
+          "t": 48827,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "tts_request",
+          "t": 48852,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 55,
+          "snippet": "Tiny water droplets gather on dust or po"
+        },
+        {
+          "name": "audio_play_called",
+          "t": 48857,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 49061,
+          "duration": 3.05
+        },
+        {
+          "name": "audio_paused",
+          "t": 54018,
+          "currentTime": 3.05,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 54050,
+          "duration": 3.05
+        },
+        {
+          "name": "tts_response",
+          "t": 65478,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "tts_request",
+          "t": 65506,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 37,
+          "snippet": "These droplets merge, growing larger."
+        },
+        {
+          "name": "audio_play_called",
+          "t": 65511,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 65714,
+          "duration": 3.54
+        },
+        {
+          "name": "audio_paused",
+          "t": 71072,
+          "currentTime": 3.54,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 71107,
+          "duration": 3.54
+        },
+        {
+          "name": "tts_response",
+          "t": 77110,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "tts_request",
+          "t": 77140,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 55,
+          "snippet": "When they become heavy enough, gravity p"
+        },
+        {
+          "name": "audio_play_called",
+          "t": 77145,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 77398,
+          "duration": 2.39
+        },
+        {
+          "name": "audio_paused",
+          "t": 81681,
+          "currentTime": 2.39,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 81682,
+          "duration": 2.39
+        },
+        {
+          "name": "tts_response",
+          "t": 91798,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "tts_request",
+          "t": 91811,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 34,
+          "snippet": "They fall through the sky as rain."
+        },
+        {
+          "name": "audio_play_called",
+          "t": 91814,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 91998,
+          "duration": 2.71
+        },
+        {
+          "name": "audio_paused",
+          "t": 96869,
+          "currentTime": 2.71,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 96898,
+          "duration": 2.71
+        },
+        {
+          "name": "tts_response",
+          "t": 102837,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "tts_request",
+          "t": 102856,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 60,
+          "snippet": "The process repeats, keeping the planet\u2019"
+        },
+        {
+          "name": "audio_play_called",
+          "t": 102860,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 103038,
+          "duration": 1.79
+        },
+        {
+          "name": "audio_paused",
+          "t": 106617,
+          "currentTime": 1.79,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 106617,
+          "duration": 1.79
+        },
+        {
+          "name": "tts_response",
+          "t": 118049,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "tts_request",
+          "t": 118062,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 60,
+          "snippet": "Rain nourishes plants and replenishes fr"
+        },
+        {
+          "name": "audio_play_called",
+          "t": 118065,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 118261,
+          "duration": 3.5
+        },
+        {
+          "name": "audio_paused",
+          "t": 123613,
+          "currentTime": 3.5,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 123613,
+          "duration": 3.5
+        },
+        {
+          "name": "tts_response",
+          "t": 133495,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "tts_request",
+          "t": 133511,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 69,
+          "snippet": "Rain falls in different forms, such as d"
+        },
+        {
+          "name": "audio_play_called",
+          "t": 133514,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 133680,
+          "duration": 3.54
+        },
+        {
+          "name": "audio_paused",
+          "t": 138810,
+          "currentTime": 3.54,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 138810,
+          "duration": 3.54
+        },
+        {
+          "name": "tts_response",
+          "t": 151090,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "tts_request",
+          "t": 151112,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 53,
+          "snippet": "Each drop carries tiny particles that ca"
+        },
+        {
+          "name": "audio_play_called",
+          "t": 151116,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 151285,
+          "duration": 4.35
+        },
+        {
+          "name": "audio_paused",
+          "t": 157560,
+          "currentTime": 4.35,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 157561,
+          "duration": 4.35
+        },
+        {
+          "name": "tts_response",
+          "t": 165477,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "tts_request",
+          "t": 165490,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 73,
+          "snippet": "The atmosphere\u2019s temperature and humidit"
+        },
+        {
+          "name": "audio_play_called",
+          "t": 165493,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 165641,
+          "duration": 3.2
+        },
+        {
+          "name": "audio_paused",
+          "t": 170485,
+          "currentTime": 3.2,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 170485,
+          "duration": 3.2
+        },
+        {
+          "name": "tts_response",
+          "t": 182576,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "tts_request",
+          "t": 182594,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 75,
+          "snippet": "After landing, water seeps into soil, ru"
+        },
+        {
+          "name": "audio_play_called",
+          "t": 182599,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 182806,
+          "duration": 4.14
+        },
+        {
+          "name": "audio_paused",
+          "t": 188840,
+          "currentTime": 4.14,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 188840,
+          "duration": 4.14
+        },
+        {
+          "name": "tts_response",
+          "t": 202544,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "tts_request",
+          "t": 203091,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 50,
+          "snippet": "The cycle is continuous, sustaining life"
+        },
+        {
+          "name": "audio_play_called",
+          "t": 203094,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 203327,
+          "duration": 4.71
+        },
+        {
+          "name": "audio_paused",
+          "t": 209699,
+          "currentTime": 4.71,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 209700,
+          "duration": 4.71
+        },
+        {
+          "name": "tts_response",
+          "t": 216534,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "audio_play_called",
+          "t": 216548,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 216728,
+          "duration": 2.94
+        },
+        {
+          "name": "audio_paused",
+          "t": 221139,
+          "currentTime": 2.94,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 221164,
+          "duration": 2.94
+        }
+      ],
+      "stopped": false,
+      "stop_at_s": null
+    },
+    "consecutive_1": {
+      "prompt": "Hello",
+      "wall_s": 21.73,
+      "final_label": "idle",
+      "final_hint": "Phiona is ready. Type a message or press the microphone.",
+      "voice_error": null,
+      "fallback_button": false,
+      "streaming_at_end": false,
+      "text_chars": 32,
+      "first_token_s": 2.95,
+      "last_text_change_s": 2.95,
+      "labels": [
+        {
+          "t": 0.02,
+          "label": "thinking",
+          "streaming": true
+        },
+        {
+          "t": 2.95,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 10.75,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 12.19,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 19.37,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 21.23,
+          "label": "idle",
+          "streaming": false
+        }
+      ],
+      "tts_requests": 2,
+      "tts_providers": [
+        "kokoro"
+      ],
+      "tts_voices": [
+        "af_heart"
+      ],
+      "tts_ok": 2,
+      "tts_statuses": [
+        200,
+        200
+      ],
+      "audio_play_started": 2,
+      "audio_ended": 2,
+      "audio_rejected": 0,
+      "audio_errors": 0,
+      "first_audio_play_s": 9.7,
+      "audio_starts_s": [
+        9.7,
+        18.51
+      ],
+      "audio_durations": [
+        0.79,
+        1.41
+      ],
+      "audio_end_s": [
+        12.4,
+        21.48
+      ],
+      "audio_overlaps_text_stream": false,
+      "tts_request_starts_s": [
+        2.96,
+        9.44
+      ],
+      "events": [
+        {
+          "name": "tts_request",
+          "t": 2961,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 6,
+          "snippet": "Hello!"
+        },
+        {
+          "name": "tts_response",
+          "t": 9394,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "tts_request",
+          "t": 9436,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 25,
+          "snippet": "How can I help you today?"
+        },
+        {
+          "name": "audio_play_called",
+          "t": 9439,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 9703,
+          "duration": 0.79
+        },
+        {
+          "name": "audio_paused",
+          "t": 12397,
+          "currentTime": 0.79,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 12397,
+          "duration": 0.79
+        },
+        {
+          "name": "tts_response",
+          "t": 18309,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "audio_play_called",
+          "t": 18328,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 18508,
+          "duration": 1.41
+        },
+        {
+          "name": "audio_paused",
+          "t": 21478,
+          "currentTime": 1.41,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 21479,
+          "duration": 1.41
+        }
+      ],
+      "stopped": false,
+      "stop_at_s": null
+    },
+    "consecutive_2": {
+      "prompt": "Say goodbye in one short sentence.",
+      "wall_s": 13.84,
+      "final_label": "idle",
+      "final_hint": "Phiona is ready. Type a message or press the microphone.",
+      "voice_error": null,
+      "fallback_button": false,
+      "streaming_at_end": false,
+      "text_chars": 8,
+      "first_token_s": 0.12,
+      "last_text_change_s": 2.13,
+      "labels": [
+        {
+          "t": 0.12,
+          "label": "thinking",
+          "streaming": true
+        },
+        {
+          "t": 2.13,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 11.8,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 13.25,
+          "label": "idle",
+          "streaming": false
+        }
+      ],
+      "tts_requests": 1,
+      "tts_providers": [
+        "kokoro"
+      ],
+      "tts_voices": [
+        "af_heart"
+      ],
+      "tts_ok": 1,
+      "tts_statuses": [
+        200
+      ],
+      "audio_play_started": 1,
+      "audio_ended": 1,
+      "audio_rejected": 0,
+      "audio_errors": 0,
+      "first_audio_play_s": 11.35,
+      "audio_starts_s": [
+        11.35
+      ],
+      "audio_durations": [
+        0.83
+      ],
+      "audio_end_s": [
+        13.47
+      ],
+      "audio_overlaps_text_stream": false,
+      "tts_request_starts_s": [
+        2.27
+      ],
+      "events": [
+        {
+          "name": "tts_request",
+          "t": 2273,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 8,
+          "snippet": "Goodbye!"
+        },
+        {
+          "name": "tts_response",
+          "t": 11156,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "audio_play_called",
+          "t": 11180,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 11346,
+          "duration": 0.83
+        },
+        {
+          "name": "audio_paused",
+          "t": 13466,
+          "currentTime": 0.83,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 13466,
+          "duration": 0.83
+        }
+      ],
+      "stopped": false,
+      "stop_at_s": null
+    },
+    "stop_synthesis": {
+      "prompt": "Explain in about 100 words how volcanoes form. Use several short sentences.",
+      "wall_s": 9.2,
+      "final_label": "idle",
+      "final_hint": "Phiona is ready. Type a message or press the microphone.",
+      "voice_error": null,
+      "fallback_button": false,
+      "streaming_at_end": false,
+      "text_chars": 652,
+      "first_token_s": 3.68,
+      "last_text_change_s": 3.68,
+      "labels": [
+        {
+          "t": 0.08,
+          "label": "thinking",
+          "streaming": true
+        },
+        {
+          "t": 3.68,
+          "label": "preparing voice",
+          "streaming": true
+        },
+        {
+          "t": 5.15,
+          "label": "idle",
+          "streaming": false
+        }
+      ],
+      "tts_requests": 1,
+      "tts_providers": [
+        "kokoro"
+      ],
+      "tts_voices": [
+        "af_heart"
+      ],
+      "tts_ok": 0,
+      "tts_statuses": [],
+      "audio_play_started": 0,
+      "audio_ended": 0,
+      "audio_rejected": 0,
+      "audio_errors": 0,
+      "first_audio_play_s": null,
+      "audio_starts_s": [],
+      "audio_durations": [],
+      "audio_end_s": [],
+      "audio_overlaps_text_stream": false,
+      "tts_request_starts_s": [
+        3.29
+      ],
+      "events": [
+        {
+          "name": "tts_request",
+          "t": 3285,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 76,
+          "snippet": "Volcanoes form when molten rock, or magm"
+        },
+        {
+          "name": "tts_fetch_error",
+          "t": 5443,
+          "err": "AbortError: signal is aborted without reason"
+        }
+      ],
+      "stopped": true,
+      "stop_at_s": 3.68
+    },
+    "stop_playback": {
+      "prompt": "Tell me a medium length story about a cat in a garden. Use six short sentences.",
+      "wall_s": 48.6,
+      "final_label": "idle",
+      "final_hint": "Phiona is ready. Type a message or press the microphone.",
+      "voice_error": null,
+      "fallback_button": false,
+      "streaming_at_end": false,
+      "text_chars": 632,
+      "first_token_s": 10.41,
+      "last_text_change_s": 17.43,
+      "labels": [
+        {
+          "t": 0.05,
+          "label": "thinking",
+          "streaming": true
+        },
+        {
+          "t": 11.6,
+          "label": "preparing voice",
+          "streaming": true
+        },
+        {
+          "t": 44.47,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 44.6,
+          "label": "idle",
+          "streaming": false
+        }
+      ],
+      "tts_requests": 2,
+      "tts_providers": [
+        "kokoro"
+      ],
+      "tts_voices": [
+        "af_heart"
+      ],
+      "tts_ok": 1,
+      "tts_statuses": [
+        200
+      ],
+      "audio_play_started": 1,
+      "audio_ended": 0,
+      "audio_rejected": 0,
+      "audio_errors": 0,
+      "first_audio_play_s": 43.54,
+      "audio_starts_s": [
+        43.54
+      ],
+      "audio_durations": [
+        4.93
+      ],
+      "audio_end_s": [],
+      "audio_overlaps_text_stream": false,
+      "tts_request_starts_s": [
+        12.19,
+        43.03
+      ],
+      "events": [
+        {
+          "name": "tts_request",
+          "t": 12186,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 94,
+          "snippet": "The moonlit garden hummed with crickets "
+        },
+        {
+          "name": "tts_response",
+          "t": 42997,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "tts_request",
+          "t": 43031,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 83,
+          "snippet": "She chased a flickering firefly, her paw"
+        },
+        {
+          "name": "audio_play_called",
+          "t": 43035,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 43544,
+          "duration": 4.93
+        },
+        {
+          "name": "tts_fetch_error",
+          "t": 45220,
+          "err": "AbortError: signal is aborted without reason"
+        },
+        {
+          "name": "audio_paused",
+          "t": 45223,
+          "currentTime": 0,
+          "ended": false
+        }
+      ],
+      "stopped": true,
+      "stop_at_s": 44.47
+    },
+    "failure_turn": {
+      "prompt": "Hello",
+      "wall_s": 3.4,
+      "final_label": "idle",
+      "final_hint": "Phiona is ready. Type a message or press the microphone.",
+      "voice_error": "Voice unavailable: Simulated Kokoro failure",
+      "fallback_button": true,
+      "streaming_at_end": false,
+      "text_chars": 72,
+      "first_token_s": 2.33,
+      "last_text_change_s": 2.75,
+      "labels": [
+        {
+          "t": 0.04,
+          "label": "thinking",
+          "streaming": true
+        },
+        {
+          "t": 2.33,
+          "label": "preparing voice",
+          "streaming": true
+        },
+        {
+          "t": 2.91,
+          "label": "idle",
+          "streaming": false
+        }
+      ],
+      "tts_requests": 2,
+      "tts_providers": [
+        "kokoro"
+      ],
+      "tts_voices": [
+        "af_heart"
+      ],
+      "tts_ok": 0,
+      "tts_statuses": [],
+      "audio_play_started": 0,
+      "audio_ended": 0,
+      "audio_rejected": 0,
+      "audio_errors": 0,
+      "first_audio_play_s": null,
+      "audio_starts_s": [],
+      "audio_durations": [],
+      "audio_end_s": [],
+      "audio_overlaps_text_stream": false,
+      "tts_request_starts_s": [
+        2.44,
+        3.0
+      ],
+      "events": [
+        {
+          "name": "tts_request",
+          "t": 2440,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 6,
+          "snippet": "Hello!"
+        },
+        {
+          "name": "tts_forced_failure",
+          "t": 2440
+        },
+        {
+          "name": "tts_request",
+          "t": 3001,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 25,
+          "snippet": "How can I help you today?"
+        },
+        {
+          "name": "tts_forced_failure",
+          "t": 3001
+        }
+      ],
+      "stopped": false,
+      "stop_at_s": null
+    },
+    "recovery_turn": {
+      "prompt": "Hello again",
+      "wall_s": 29.92,
+      "final_label": "idle",
+      "final_hint": "Phiona is ready. Type a message or press the microphone.",
+      "voice_error": null,
+      "fallback_button": false,
+      "streaming_at_end": false,
+      "text_chars": 38,
+      "first_token_s": 9.62,
+      "last_text_change_s": 9.88,
+      "labels": [
+        {
+          "t": 0.02,
+          "label": "thinking",
+          "streaming": true
+        },
+        {
+          "t": 9.88,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 19.49,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 21.2,
+          "label": "preparing voice",
+          "streaming": false
+        },
+        {
+          "t": 27.47,
+          "label": "speaking",
+          "streaming": false
+        },
+        {
+          "t": 29.45,
+          "label": "idle",
+          "streaming": false
+        }
+      ],
+      "tts_requests": 2,
+      "tts_providers": [
+        "kokoro"
+      ],
+      "tts_voices": [
+        "af_heart"
+      ],
+      "tts_ok": 2,
+      "tts_statuses": [
+        200,
+        200
+      ],
+      "audio_play_started": 2,
+      "audio_ended": 2,
+      "audio_rejected": 0,
+      "audio_errors": 0,
+      "first_audio_play_s": 18.31,
+      "audio_starts_s": [
+        18.31,
+        26.83
+      ],
+      "audio_durations": [
+        1,
+        1.41
+      ],
+      "audio_end_s": [
+        21.48,
+        29.67
+      ],
+      "audio_overlaps_text_stream": false,
+      "tts_request_starts_s": [
+        9.91,
+        17.77
+      ],
+      "events": [
+        {
+          "name": "tts_request",
+          "t": 9907,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 12,
+          "snippet": "Hello again!"
+        },
+        {
+          "name": "tts_response",
+          "t": 17758,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "tts_request",
+          "t": 17774,
+          "provider": "kokoro",
+          "voice": "af_heart",
+          "chars": 25,
+          "snippet": "How can I help you today?"
+        },
+        {
+          "name": "audio_play_called",
+          "t": 17778,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 18310,
+          "duration": 1
+        },
+        {
+          "name": "audio_paused",
+          "t": 21442,
+          "currentTime": 1,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 21475,
+          "duration": 1
+        },
+        {
+          "name": "tts_response",
+          "t": 26629,
+          "status": 200,
+          "tts": null,
+          "voice": null,
+          "synth": null,
+          "audio": null
+        },
+        {
+          "name": "audio_play_called",
+          "t": 26665,
+          "volume": 1
+        },
+        {
+          "name": "audio_play_started",
+          "t": 26830,
+          "duration": 1.41
+        },
+        {
+          "name": "audio_paused",
+          "t": 29665,
+          "currentTime": 1.41,
+          "ended": true
+        },
+        {
+          "name": "audio_ended",
+          "t": 29666,
+          "duration": 1.41
+        }
+      ],
+      "stopped": false,
+      "stop_at_s": null
+    }
+  },
+  "paid_elevenlabs_request_made": false
+}

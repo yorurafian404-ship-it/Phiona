@@ -1,0 +1,6 @@
+[25516:22212:1227/202716.781:ERROR:components\policy\core\common\cloud\cloud_policy_validator.cc:688] [policy_type=google/chrome/machine-level-user] Cached key new signature verification failed
+[25516:24876:1227/202716.994:ERROR:chrome\browser\extensions\external_registry_loader_win.cc:147] Missing value path for key Software\Google\Chrome\Extensions\dngcpimnedloihjnnfngkgjoidhnaolf.
+[25516:24876:1227/202716.994:ERROR:chrome\browser\extensions\external_registry_loader_win.cc:147] Missing value path for key Software\Google\Chrome\Extensions\fcoeoabgfenejglbffodgkkbkcdhcgfn.
+
+DevTools listening on ws://127.0.0.1:9333/devtools/browser/adfb3e33-7d14-4aa1-a867-b1052ae93aa6
+Created TensorFlow Lite XNNPACK delegate for CPU.

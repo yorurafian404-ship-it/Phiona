@@ -1,0 +1,93 @@
+1. Settings page
+{
+  "has_provider": true,
+  "has_voice": true,
+  "has_speed": true,
+  "has_volume": true,
+  "has_status": true,
+  "has_test": true,
+  "has_el_backup": true,
+  "autospeak_row": "Auto-speak responses Read assistant replies aloud with the selected voice TTS provider Kokoro runs locally and free. ElevenLabs is the paid ",
+  "provider_select": {
+    "value": "kokoro",
+    "options": [
+      "Kokoro (local, free)",
+      "ElevenLabs (Jessica backup, paid)"
+    ]
+  },
+  "voice_select": {
+    "value": "af_heart",
+    "options": [
+      "Heart \u2014 US female, warm and soft (default)",
+      "Jessica \u2014 US female, clear and friendly",
+      "Bella \u2014 US female, bright and clear",
+      "Nova \u2014 US female, smooth and even",
+      "Alloy \u2014 US female, neutral and steady",
+      "River \u2014 US female, calm and low",
+      "Nicole \u2014 US female, soft and breathy",
+      "Sarah \
+2. Test voice
+{
+  "events": [
+    {
+      "name": "tts_request",
+      "t": 10,
+      "provider": "kokoro",
+      "voice": "af_heart",
+      "chars": 40,
+      "snippet": "Hello. I am Phiona. This is how I sound."
+    },
+    {
+      "name": "tts_response",
+      "t": 10682,
+      "status": 200,
+      "tts": null,
+      "voice": null,
+      "synth": null,
+      "audio": null
+    },
+    {
+      "name": "audio_play_called",
+      "t": 10691,
+      "volume": 1
+    },
+    {
+      "name": "audio_play_started",
+      "t": 11159,
+      "duration": 2.65
+    },
+    {
+      "name": "audio_paused",
+      "t": 14911,
+      "currentTime": 2.65,
+      "ended": true
+    },
+    {
+      "name": "audio_ended",
+      "t": 14913,
+      "duration": 2.65
+    }
+  ],
+  "error_text": null
+}
+3. Provider switch (no call)
+{'elevenlabs': {'set_result': {'ok': True, 'value': 'elevenlabs'}, 'stored_provider': 'elevenlabs', 'tts_requests_made': 0}, 'kokoro': {'set_result': {'ok': True, 'value': 'kokoro'}, 'stored_provider': 'kokoro', 'tts_requests_made': 0}, 'paid_request_made': False}
+4a. Greeting
+{'wall_s': 16.79, 'final_label': 'idle', 'text_chars': 32, 'first_token_s': 3.29, 'first_audio_play_s': 7.91, 'tts_ok': 2, 'audio_play_started': 2, 'audio_ended': 2, 'voice_error': None}
+4b. Three-sentence answer
+{'wall_s': 96.73, 'final_label': 'idle', 'text_chars': 308, 'first_token_s': 4.38, 'first_audio_play_s': 36.46, 'tts_ok': 3, 'audio_play_started': 3, 'audio_ended': 3, 'audio_overlaps_text_stream': False, 'voice_error': None}
+4c. Long answer
+{'wall_s': 221.41, 'final_label': 'idle', 'text_chars': 800, 'first_token_s': 5.99, 'first_audio_play_s': 15.47, 'last_text_change_s': 5.99, 'tts_ok': 15, 'audio_play_started': 15, 'audio_ended': 15, 'audio_overlaps_text_stream': False, 'voice_error': None}
+4d. Two consecutive turns
+consecutive_1 {'wall_s': 21.73, 'final_label': 'idle', 'tts_ok': 2, 'audio_play_started': 2, 'audio_ended': 2, 'voice_error': None}
+consecutive_2 {'wall_s': 13.84, 'final_label': 'idle', 'tts_ok': 1, 'audio_play_started': 1, 'audio_ended': 1, 'voice_error': None}
+4e. Stop during synthesis
+{'stopped': True, 'stop_at_s': 3.68, 'final_label': 'idle', 'tts_requests': 1, 'audio_play_started': 0, 'audio_ended': 0, 'voice_error': None, 'streaming_at_end': False}
+4f. Stop during playback
+{'stopped': True, 'stop_at_s': 44.47, 'final_label': 'idle', 'tts_requests': 2, 'audio_play_started': 1, 'audio_ended': 0, 'voice_error': None, 'streaming_at_end': False}
+4g. Recovery after failed TTS
+{'final_label': 'idle', 'voice_error': 'Voice unavailable: Simulated Kokoro failure', 'fallback_button': True, 'tts_requests': 2, 'tts_statuses': [], 'audio_play_started': 0, 'text_chars': 72}
+{'clicked': True, 'stored_provider': 'elevenlabs', 'tts_requests_made_by_click': 0}
+recovery {'final_label': 'idle', 'voice_error': None, 'tts_providers': ['kokoro'], 'tts_ok': 2, 'audio_play_started': 2, 'audio_ended': 2}
+saved C:\Phiona\Phase12-desktop-results.json
+EXIT=0

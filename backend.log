@@ -1,0 +1,65 @@
+[33mA new version of OpenJarvis is available (v1.0.2 → v1.0.4)
+Update: pip install --upgrade openjarvis
+Or run: jarvis self-update[0m
+
+   ╭─────╮       ___                  _                 _    
+  ╱ ╭───╮ ╲    / _ \ _ __  ___ _ _  | | __ _ _ ___  _(_)___
+ │  │ ◉ │  │  | | | | '_ \/ -_) ' \ | |/ _` | '_\ V /| (_-<
+  ╲ ╰───╯ ╱    \___/| .__/\___|_||_||_|\__,_|_|  \_/ |_/__/
+   ╰─────╯          |_|     Private AI on your machine
+
+  Speech: faster-whisper
+WARNING openjarvis.system.builder: Failed to resolve memory backend: No module named 'openjarvis_rust'
+  Scheduler: active
+Starting OpenJarvis API server
+  Engine: ollama
+  Model:  qwen3.5:0.8b
+  Agent:  simple
+  URL:    http://127.0.0.1:8000
+INFO:     Started server process [15024]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:62754 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55002 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55002 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55002 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55002 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53857 - "POST /v1/connections/custom HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53857 - "POST /v1/connections/custom/custom_78ff676b/test HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53857 - "POST /v1/connections/custom/custom_78ff676b/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53857 - "POST /v1/connections/custom/custom_78ff676b/model HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53857 - "GET /v1/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53857 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53857 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65475 - "DELETE /v1/connections/custom/custom_78ff676b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62834 - "POST /v1/connections/custom HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62834 - "POST /v1/connections/custom/custom_1fd75dff/test HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62834 - "POST /v1/connections/custom/custom_1fd75dff/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62834 - "POST /v1/connections/custom/custom_1fd75dff/model HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62834 - "GET /v1/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62834 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62834 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62834 - "PUT /v1/connections/custom/custom_1fd75dff HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62834 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62834 - "POST /v1/connections/custom/custom_1fd75dff/toggle HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62834 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60593 - "DELETE /v1/connections/custom/custom_1fd75dff HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60609 - "POST /v1/connections/custom HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60609 - "POST /v1/connections/custom/custom_e93bcc41/test HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60609 - "POST /v1/connections/custom/custom_e93bcc41/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60609 - "POST /v1/connections/custom/custom_e93bcc41/model HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60609 - "GET /v1/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60609 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60609 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60609 - "PUT /v1/connections/custom/custom_e93bcc41 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60609 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60609 - "POST /v1/connections/custom/custom_e93bcc41/toggle HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60609 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60609 - "GET /v1/providers HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60609 - "POST /v1/connections/custom HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60609 - "POST /v1/connections/custom/custom_11f8bbf3/test HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60609 - "DELETE /v1/connections/custom/custom_11f8bbf3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60213 - "DELETE /v1/connections/custom/custom_e93bcc41 HTTP/1.1" 200 OK
+error uploading: HTTPSConnectionPool(host='34.231.106.201.sslip.io', port=443): Max retries exceeded with url: /batch/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='34.231.106.201.sslip.io', port=443) at 0x2b98eb97950>, 'Connection to 34.231.106.201.sslip.io timed out. (connect timeout=15)'))
+error uploading: HTTPSConnectionPool(host='34.231.106.201.sslip.io', port=443): Max retries exceeded with url: /batch/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='34.231.106.201.sslip.io', port=443) at 0x2b98eca4210>, 'Connection to 34.231.106.201.sslip.io timed out. (connect timeout=15)'))
